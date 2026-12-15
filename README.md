@@ -5,7 +5,7 @@ matching systems to IoT air quality monitors. AIML-CSE student by day,
 solo dev always.
 
 ## 🔨 Currently Building
-- **LocalAid** - a city-wise emergency contacts finder for India with community-driven data (HTML · CSS · JS · PHP · MySQL)
+- **JobPortal** - A recruitment platform connecting job seekers and recruiters, featuring job search, featured listings, saved jobs and dedicated dashboards (React · Vite · Node.js · Express · MySQL).
 
 ## 🚀 Projects Built
 - **RaktSetu** - real-time blood donor matching & emergency alert system (MySQL · PHP · HTML/CSS)
